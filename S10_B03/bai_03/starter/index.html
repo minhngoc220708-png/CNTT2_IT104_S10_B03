@@ -21,6 +21,7 @@
         </ul>
       </nav>
       <div class="shop-tools">
+        <!-- Dùng GET vì tìm kiếm chỉ đọc dữ liệu, cho phép lưu/chia sẻ URL kết quả và tải lại trang an toàn (khác POST dùng cho thao tác thay đổi dữ liệu). -->
         <form class="search-form" action="/tim-kiem" method="get">
           <label for="tu-khoa">Tìm</label>
           <input type="text" name="tu_khoa" id="tu-khoa" placeholder="Ô gấp, áo mưa" required>
@@ -62,12 +63,12 @@
           <article class="product-card">
             <img src="images/boc-giay.png" alt="Hai chiếc bọc giày cao cổ màu đỏ gạch, đế đen" width="480" height="360">
             <h3 class="product-name">Bọc giày đi mưa</h3>
-            <p class="search-form">Đế chống trơn, dùng cho giày cỡ 36 đến 43.</p>
+            <p class="product-desc">Đế chống trơn, dùng cho giày cỡ 36 đến 43.</p>
             <p class="product-price">45.000 đồng</p>
           </article>
           <article class="product-card">
             <img src="images/tui-trum-ba-lo.png" alt="Tấm trùm ba lô màu xanh ngọc có viền chun" width="480" height="360">
-            <h3 class="product-card">Tấm trùm ba lô</h3>
+            <h3 class="product-name">Tấm trùm ba lô</h3>
             <p class="product-desc">Chun co giãn, vừa ba lô từ 15 đến 30 lít.</p>
             <p class="product-price">59.000 đồng</p>
           </article>
